@@ -1,23 +1,14 @@
 {
-  "triggered_at": "2026-12-18T17:59:53Z",
+  "triggered_at": "2026-12-18T21:51:59Z",
   "changed": [
-    {
-      "repo": "ptitSeb/box64",
-      "name": "Box64 (Official)",
-      "old": "c1e220f",
-      "new": "14bc474",
-      "full": "14bc4749249148a1c83de22016838ef5b3bb5da9",
-      "msg": "[WOA] Ported WowBox64 and Box64EC to Windows on Arm to replace Prism (#4906)",
-      "date": "2026-12-18T17:48:59Z"
-    },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "b5fa528",
-      "new": "c316799",
-      "full": "c316799401beaecb9b1fe38ff4612e351a685983",
-      "msg": "ci: Uprev Xwayland to 24.1.15",
-      "date": "2026-12-18T17:01:12.000+00:00"
+      "old": "c316799",
+      "new": "b4028af",
+      "full": "b4028af63032724a2b9d53e27e0b6226f9453d32",
+      "msg": "nir/opt_reassociate: skip if sort_by_rank=false and CSE heuristic fails",
+      "date": "2026-12-18T21:05:57.000+00:00"
     }
   ]
 }
