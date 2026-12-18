@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T13:52:48Z",
+  "updated_at": "2026-12-18T13:28:13Z",
   "source": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
-  "mirror_release": "https://github.com/The412Banner/Nightlies/releases/tag/stevenmxz-drivers",
+  "mirror_release": "https://github.com/sad25kag/Nightlies/releases/tag/stevenmxz-drivers",
   "total_releases": 87,
   "total_assets": 125,
   "releases": [
@@ -15,7 +15,7 @@
           "mirror_name": "v27.0.0-R4-patch_Turnip_v27.0.0-R4-patch.zip",
           "size": 2589838,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R4-patch/Turnip_v27.0.0-R4-patch.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R4-patch_Turnip_v27.0.0-R4-patch.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R4-patch_Turnip_v27.0.0-R4-patch.zip",
           "published_at": "2026-12-13T20:11:10Z"
         }
       ]
@@ -30,7 +30,7 @@
           "mirror_name": "v27-r4_Turnip_Gen8_V41.zip",
           "size": 2589370,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_Gen8_V41.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_Gen8_V41.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_Gen8_V41.zip",
           "published_at": "2026-12-13T07:24:12Z"
         },
         {
@@ -38,7 +38,7 @@
           "mirror_name": "v27-r4_Turnip_Gen8_V41_patched.zip",
           "size": 2621108,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_Gen8_V41_patched.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_Gen8_V41_patched.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_Gen8_V41_patched.zip",
           "published_at": "2026-12-13T07:24:13Z"
         },
         {
@@ -46,7 +46,7 @@
           "mirror_name": "v27-r4_Turnip_v27.0.0-R4-Oneui.zip",
           "size": 2588479,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_v27.0.0-R4-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_v27.0.0-R4-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_v27.0.0-R4-Oneui.zip",
           "published_at": "2026-12-13T07:24:09Z"
         },
         {
@@ -54,7 +54,7 @@
           "mirror_name": "v27-r4_Turnip_v27.0.0-R4-Unified.zip",
           "size": 2621110,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_v27.0.0-R4-Unified.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_v27.0.0-R4-Unified.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_v27.0.0-R4-Unified.zip",
           "published_at": "2026-12-13T07:24:10Z"
         },
         {
@@ -62,7 +62,7 @@
           "mirror_name": "v27-r4_Turnip_v27.0.0-R4.zip",
           "size": 2588336,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_v27.0.0-R4.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_v27.0.0-R4.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27-r4_Turnip_v27.0.0-R4.zip",
           "published_at": "2026-12-13T07:24:08Z"
         }
       ]
@@ -77,7 +77,7 @@
           "mirror_name": "v891.17_v891.17.zip",
           "size": 35204434,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v891.17/v891.17.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v891.17_v891.17.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v891.17_v891.17.zip",
           "published_at": "2026-11-24T16:44:18Z"
         }
       ]
@@ -92,7 +92,7 @@
           "mirror_name": "v886.6_v886.6.zip",
           "size": 15564003,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v886.6/v886.6.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v886.6_v886.6.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v886.6_v886.6.zip",
           "published_at": "2026-11-24T18:06:30Z"
         }
       ]
@@ -107,7 +107,7 @@
           "mirror_name": "v40_Turnip_v27.0.0-R3.zip",
           "size": 2591380,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v40/Turnip_v27.0.0-R3.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v40_Turnip_v27.0.0-R3.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v40_Turnip_v27.0.0-R3.zip",
           "published_at": "2026-11-23T13:18:44Z"
         }
       ]
@@ -122,7 +122,7 @@
           "mirror_name": "v891.14_v891.14.zip",
           "size": 34181579,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v891.14/v891.14.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v891.14_v891.14.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v891.14_v891.14.zip",
           "published_at": "2026-11-06T00:22:35Z"
         }
       ]
@@ -137,7 +137,7 @@
           "mirror_name": "v891.11_891.11.zip",
           "size": 34254704,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v891.11/891.11.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v891.11_891.11.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v891.11_891.11.zip",
           "published_at": "2026-10-23T21:58:24Z"
         }
       ]
@@ -152,7 +152,7 @@
           "mirror_name": "v891.7_v891.7.zip",
           "size": 35912180,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v891.7/v891.7.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v891.7_v891.7.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v891.7_v891.7.zip",
           "published_at": "2026-10-20T15:21:24Z"
         }
       ]
@@ -167,7 +167,7 @@
           "mirror_name": "v39_Turnip_Gen8_V39.zip",
           "size": 2668050,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v39/Turnip_Gen8_V39.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v39_Turnip_Gen8_V39.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v39_Turnip_Gen8_V39.zip",
           "published_at": "2026-11-07T15:51:07Z"
         },
         {
@@ -175,7 +175,7 @@
           "mirror_name": "v39_Turnip_Gen8_V39_Patched.zip",
           "size": 2705084,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v39/Turnip_Gen8_V39_Patched.zip",
-          "mirror_url": null,
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v39_Turnip_Gen8_V39_Patched.zip",
           "published_at": "2026-11-07T16:03:53Z"
         },
         {
@@ -183,7 +183,7 @@
           "mirror_name": "v39_Turnip_v27.0.0-R2-Oneui.zip",
           "size": 2663729,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v39/Turnip_v27.0.0-R2-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v39_Turnip_v27.0.0-R2-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v39_Turnip_v27.0.0-R2-Oneui.zip",
           "published_at": "2026-11-07T15:51:06Z"
         },
         {
@@ -191,7 +191,7 @@
           "mirror_name": "v39_Turnip_v27.0.0-R2.zip",
           "size": 2663719,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v39/Turnip_v27.0.0-R2.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v39_Turnip_v27.0.0-R2.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v39_Turnip_v27.0.0-R2.zip",
           "published_at": "2026-11-07T15:51:04Z"
         }
       ]
@@ -206,7 +206,7 @@
           "mirror_name": "v27.0.0-R1_Turnip_Gen8_V38.zip",
           "size": 2765405,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R1/Turnip_Gen8_V38.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R1_Turnip_Gen8_V38.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R1_Turnip_Gen8_V38.zip",
           "published_at": "2026-10-19T08:49:35Z"
         },
         {
@@ -214,7 +214,7 @@
           "mirror_name": "v27.0.0-R1_Turnip_Gen8_V38_Patched.zip",
           "size": 2805553,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R1/Turnip_Gen8_V38_Patched.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R1_Turnip_Gen8_V38_Patched.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R1_Turnip_Gen8_V38_Patched.zip",
           "published_at": "2026-10-19T08:49:37Z"
         },
         {
@@ -222,7 +222,7 @@
           "mirror_name": "v27.0.0-R1_Turnip_v27.0.0-R1-Oneui.zip",
           "size": 2764954,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R1/Turnip_v27.0.0-R1-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R1_Turnip_v27.0.0-R1-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R1_Turnip_v27.0.0-R1-Oneui.zip",
           "published_at": "2026-10-19T08:49:34Z"
         },
         {
@@ -230,7 +230,7 @@
           "mirror_name": "v27.0.0-R1_Turnip_v27.0.0-R1.zip",
           "size": 2765466,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R1/Turnip_v27.0.0-R1.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R1_Turnip_v27.0.0-R1.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27.0.0-R1_Turnip_v27.0.0-R1.zip",
           "published_at": "2026-10-19T08:49:33Z"
         }
       ]
@@ -245,7 +245,7 @@
           "mirror_name": "gamesir_Turnip-Rutabaga-v3.zip",
           "size": 3471547,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/gamesir/Turnip-Rutabaga-v3.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/gamesir_Turnip-Rutabaga-v3.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/gamesir_Turnip-Rutabaga-v3.zip",
           "published_at": "2026-10-14T12:23:46Z"
         }
       ]
@@ -260,7 +260,7 @@
           "mirror_name": "v863.1_a7xx_v863.1.zip",
           "size": 19871206,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v863.1_a7xx/v863.1.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v863.1_a7xx_v863.1.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v863.1_a7xx_v863.1.zip",
           "published_at": "2026-05-23T10:43:07Z"
         }
       ]
@@ -275,7 +275,7 @@
           "mirror_name": "v37_Turnip_Gen8_V37.zip",
           "size": 2767183,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_Gen8_V37.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v37_Turnip_Gen8_V37.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v37_Turnip_Gen8_V37.zip",
           "published_at": "2026-09-30T10:10:07Z"
         },
         {
@@ -283,7 +283,7 @@
           "mirror_name": "v37_Turnip_Gen8_V37_patch.zip",
           "size": 2802362,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_Gen8_V37_patch.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v37_Turnip_Gen8_V37_patch.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v37_Turnip_Gen8_V37_patch.zip",
           "published_at": "2026-09-30T12:19:50Z"
         },
         {
@@ -291,7 +291,7 @@
           "mirror_name": "v37_Turnip_v26.3.0-R6-Oneui.zip",
           "size": 2762371,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_v26.3.0-R6-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v37_Turnip_v26.3.0-R6-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v37_Turnip_v26.3.0-R6-Oneui.zip",
           "published_at": "2026-09-30T10:10:11Z"
         },
         {
@@ -299,7 +299,7 @@
           "mirror_name": "v37_Turnip_v26.3.0-R6.zip",
           "size": 2762434,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_v26.3.0-R6.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v37_Turnip_v26.3.0-R6.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v37_Turnip_v26.3.0-R6.zip",
           "published_at": "2026-09-30T10:10:09Z"
         }
       ]
@@ -314,7 +314,7 @@
           "mirror_name": "v36_Turnip_Gen8_V36.zip",
           "size": 2764598,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v36/Turnip_Gen8_V36.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v36_Turnip_Gen8_V36.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v36_Turnip_Gen8_V36.zip",
           "published_at": "2026-09-08T11:07:52Z"
         }
       ]
@@ -329,7 +329,7 @@
           "mirror_name": "v35_Turnip_Gen8_V35.zip",
           "size": 2754706,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v35/Turnip_Gen8_V35.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v35_Turnip_Gen8_V35.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v35_Turnip_Gen8_V35.zip",
           "published_at": "2026-08-24T12:42:14Z"
         }
       ]
@@ -344,7 +344,7 @@
           "mirror_name": "v34_Turnip_Gen8_V34.zip",
           "size": 2800551,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v34/Turnip_Gen8_V34.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v34_Turnip_Gen8_V34.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v34_Turnip_Gen8_V34.zip",
           "published_at": "2026-08-04T08:55:23Z"
         }
       ]
@@ -359,7 +359,7 @@
           "mirror_name": "v33_Turnip_Gen8_V33.zip",
           "size": 2781967,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v33/Turnip_Gen8_V33.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v33_Turnip_Gen8_V33.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v33_Turnip_Gen8_V33.zip",
           "published_at": "2026-07-14T12:24:20Z"
         }
       ]
@@ -374,7 +374,7 @@
           "mirror_name": "v32_Turnip_Gen8_V32.zip",
           "size": 2759975,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v32/Turnip_Gen8_V32.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v32_Turnip_Gen8_V32.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v32_Turnip_Gen8_V32.zip",
           "published_at": "2026-06-09T12:33:02Z"
         }
       ]
@@ -389,7 +389,7 @@
           "mirror_name": "v26.3.0-R5_Turnip_v26.3.0-R5-Oneui.zip",
           "size": 2764878,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R5/Turnip_v26.3.0-R5-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R5_Turnip_v26.3.0-R5-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R5_Turnip_v26.3.0-R5-Oneui.zip",
           "published_at": "2026-09-08T11:04:09Z"
         },
         {
@@ -397,7 +397,7 @@
           "mirror_name": "v26.3.0-R5_Turnip_v26.3.0-R5.zip",
           "size": 2764873,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R5/Turnip_v26.3.0-R5.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R5_Turnip_v26.3.0-R5.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R5_Turnip_v26.3.0-R5.zip",
           "published_at": "2026-09-08T11:04:08Z"
         }
       ]
@@ -412,7 +412,7 @@
           "mirror_name": "v26.3.0-R4_Turnip_v26.3.0-R4-Oneui.zip",
           "size": 2753448,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R4/Turnip_v26.3.0-R4-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R4_Turnip_v26.3.0-R4-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R4_Turnip_v26.3.0-R4-Oneui.zip",
           "published_at": "2026-08-24T12:43:52Z"
         },
         {
@@ -420,7 +420,7 @@
           "mirror_name": "v26.3.0-R4_Turnip_v26.3.0-R4.zip",
           "size": 2754099,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R4/Turnip_v26.3.0-R4.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R4_Turnip_v26.3.0-R4.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R4_Turnip_v26.3.0-R4.zip",
           "published_at": "2026-08-24T12:43:51Z"
         }
       ]
@@ -435,7 +435,7 @@
           "mirror_name": "v26.3.0-R3_Turnip_v26.3.0-R3-Oneui.zip",
           "size": 2804255,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R3/Turnip_v26.3.0-R3-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R3_Turnip_v26.3.0-R3-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R3_Turnip_v26.3.0-R3-Oneui.zip",
           "published_at": "2026-08-04T18:36:02Z"
         },
         {
@@ -443,7 +443,7 @@
           "mirror_name": "v26.3.0-R3_Turnip_v26.3.0-R3.zip",
           "size": 2804002,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R3/Turnip_v26.3.0-R3.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R3_Turnip_v26.3.0-R3.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R3_Turnip_v26.3.0-R3.zip",
           "published_at": "2026-08-04T18:35:48Z"
         }
       ]
@@ -458,7 +458,7 @@
           "mirror_name": "v26.3.0-R2_Turnip_v26.3.0-R2-Oneui.zip",
           "size": 2800043,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R2/Turnip_v26.3.0-R2-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R2_Turnip_v26.3.0-R2-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R2_Turnip_v26.3.0-R2-Oneui.zip",
           "published_at": "2026-08-02T10:14:57Z"
         },
         {
@@ -466,7 +466,7 @@
           "mirror_name": "v26.3.0-R2_Turnip_v26.3.0-R2.zip",
           "size": 2799859,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R2/Turnip_v26.3.0-R2.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R2_Turnip_v26.3.0-R2.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R2_Turnip_v26.3.0-R2.zip",
           "published_at": "2026-08-02T10:14:59Z"
         }
       ]
@@ -481,7 +481,7 @@
           "mirror_name": "v26.3.0-R1_Turnip_v26.3.0-R1-Oneui.zip",
           "size": 2784301,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R1/Turnip_v26.3.0-R1-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R1_Turnip_v26.3.0-R1-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R1_Turnip_v26.3.0-R1-Oneui.zip",
           "published_at": "2026-07-15T18:19:20Z"
         },
         {
@@ -489,7 +489,7 @@
           "mirror_name": "v26.3.0-R1_Turnip_v26.3.0-R1.zip",
           "size": 2783775,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R1/Turnip_v26.3.0-R1.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R1_Turnip_v26.3.0-R1.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.3.0-R1_Turnip_v26.3.0-R1.zip",
           "published_at": "2026-07-15T18:19:14Z"
         }
       ]
@@ -504,7 +504,7 @@
           "mirror_name": "v26.2.0-R8_Turnip_v26.2.0-R8.zip",
           "size": 2764323,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R8/Turnip_v26.2.0-R8.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R8_Turnip_v26.2.0-R8.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R8_Turnip_v26.2.0-R8.zip",
           "published_at": "2026-07-09T23:10:12Z"
         },
         {
@@ -512,7 +512,7 @@
           "mirror_name": "v26.2.0-R8_Turnip_v26.2.0-R8_OneUI.zip",
           "size": 2764114,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R8/Turnip_v26.2.0-R8_OneUI.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R8_Turnip_v26.2.0-R8_OneUI.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R8_Turnip_v26.2.0-R8_OneUI.zip",
           "published_at": "2026-07-09T23:10:14Z"
         }
       ]
@@ -527,7 +527,7 @@
           "mirror_name": "v26.2.0-R7_Turnip_v26.2.0-R7-Oneui.zip",
           "size": 2780931,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R7/Turnip_v26.2.0-R7-Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R7_Turnip_v26.2.0-R7-Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R7_Turnip_v26.2.0-R7-Oneui.zip",
           "published_at": "2026-06-25T20:05:02Z"
         },
         {
@@ -535,7 +535,7 @@
           "mirror_name": "v26.2.0-R7_Turnip_v26.2.0-R7.zip",
           "size": 2780600,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R7/Turnip_v26.2.0-R7.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R7_Turnip_v26.2.0-R7.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R7_Turnip_v26.2.0-R7.zip",
           "published_at": "2026-06-25T20:05:00Z"
         }
       ]
@@ -550,7 +550,7 @@
           "mirror_name": "v26.2.0-R6_Turnip_v26.2.0-R6.zip",
           "size": 2782875,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R6/Turnip_v26.2.0-R6.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R6_Turnip_v26.2.0-R6.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R6_Turnip_v26.2.0-R6.zip",
           "published_at": "2026-06-09T12:54:05Z"
         },
         {
@@ -558,7 +558,7 @@
           "mirror_name": "v26.2.0-R6_Turnip_v26.2.0-R6_Oneui.zip",
           "size": 2782863,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R6/Turnip_v26.2.0-R6_Oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R6_Turnip_v26.2.0-R6_Oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R6_Turnip_v26.2.0-R6_Oneui.zip",
           "published_at": "2026-06-09T12:54:06Z"
         }
       ]
@@ -573,7 +573,7 @@
           "mirror_name": "v26.2.0-R5_Turnip_v26.2.0-R5_OneUI.zip",
           "size": 2712724,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R5/Turnip_v26.2.0-R5_OneUI.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R5_Turnip_v26.2.0-R5_OneUI.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R5_Turnip_v26.2.0-R5_OneUI.zip",
           "published_at": "2026-05-30T18:06:46Z"
         },
         {
@@ -581,7 +581,7 @@
           "mirror_name": "v26.2.0-R5_Turnip_v26.2.0_R5.zip",
           "size": 2712437,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R5/Turnip_v26.2.0_R5.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R5_Turnip_v26.2.0_R5.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R5_Turnip_v26.2.0_R5.zip",
           "published_at": "2026-05-30T18:06:45Z"
         },
         {
@@ -589,7 +589,7 @@
           "mirror_name": "v26.2.0-R5_Turnip_v26.2.0_R5_patched.zip",
           "size": 2716215,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R5/Turnip_v26.2.0_R5_patched.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R5_Turnip_v26.2.0_R5_patched.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R5_Turnip_v26.2.0_R5_patched.zip",
           "published_at": "2026-05-30T18:06:48Z"
         }
       ]
@@ -604,7 +604,7 @@
           "mirror_name": "v26.2.0-R4_Turnio_v26.2.0_R4.zip",
           "size": 2700091,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R4/Turnio_v26.2.0_R4.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R4_Turnio_v26.2.0_R4.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R4_Turnio_v26.2.0_R4.zip",
           "published_at": "2026-05-15T07:56:44Z"
         },
         {
@@ -612,7 +612,7 @@
           "mirror_name": "v26.2.0-R4_Turnip_v26.2.0_R4_OneUI.zip",
           "size": 2700301,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R4/Turnip_v26.2.0_R4_OneUI.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R4_Turnip_v26.2.0_R4_OneUI.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R4_Turnip_v26.2.0_R4_OneUI.zip",
           "published_at": "2026-05-15T07:56:45Z"
         }
       ]
@@ -627,7 +627,7 @@
           "mirror_name": "turnip_v26.3.0_r3_Turnip_26.2.0_R3_OneUI.zip",
           "size": 2675675,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/turnip_v26.3.0_r3/Turnip_26.2.0_R3_OneUI.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/turnip_v26.3.0_r3_Turnip_26.2.0_R3_OneUI.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/turnip_v26.3.0_r3_Turnip_26.2.0_R3_OneUI.zip",
           "published_at": "2026-05-01T10:31:01Z"
         },
         {
@@ -635,7 +635,7 @@
           "mirror_name": "turnip_v26.3.0_r3_Turnip_v26.2.0_R3.zip",
           "size": 2675326,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/turnip_v26.3.0_r3/Turnip_v26.2.0_R3.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/turnip_v26.3.0_r3_Turnip_v26.2.0_R3.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/turnip_v26.3.0_r3_Turnip_v26.2.0_R3.zip",
           "published_at": "2026-05-01T10:31:00Z"
         }
       ]
@@ -650,7 +650,7 @@
           "mirror_name": "gen_8_v31_Turnip_Gen8_V31.zip",
           "size": 2700162,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/gen_8_v31/Turnip_Gen8_V31.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/gen_8_v31_Turnip_Gen8_V31.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/gen_8_v31_Turnip_Gen8_V31.zip",
           "published_at": "2026-05-15T07:59:45Z"
         }
       ]
@@ -665,7 +665,7 @@
           "mirror_name": "gen_8_v30_Turnip_Gen8_V30.zip",
           "size": 2674301,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/gen_8_v30/Turnip_Gen8_V30.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/gen_8_v30_Turnip_Gen8_V30.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/gen_8_v30_Turnip_Gen8_V30.zip",
           "published_at": "2026-05-01T10:29:15Z"
         }
       ]
@@ -680,7 +680,7 @@
           "mirror_name": "v29_Turnip_Gen8_V29.zip",
           "size": 2674396,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v29/Turnip_Gen8_V29.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v29_Turnip_Gen8_V29.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v29_Turnip_Gen8_V29.zip",
           "published_at": "2026-04-26T11:43:42Z"
         }
       ]
@@ -695,7 +695,7 @@
           "mirror_name": "v26.2.0-R2_Turnip_v26.2.0_R2.zip",
           "size": 3526334,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R2/Turnip_v26.2.0_R2.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R2_Turnip_v26.2.0_R2.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R2_Turnip_v26.2.0_R2.zip",
           "published_at": "2026-04-26T11:44:19Z"
         }
       ]
@@ -710,7 +710,7 @@
           "mirror_name": "v28_Turnip_Gen8_V28.zip",
           "size": 3525761,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v28/Turnip_Gen8_V28.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v28_Turnip_Gen8_V28.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v28_Turnip_Gen8_V28.zip",
           "published_at": "2026-04-15T20:34:30Z"
         }
       ]
@@ -725,7 +725,7 @@
           "mirror_name": "v26.2.0-R1_Turnip_v26.2.0_R1.zip",
           "size": 3525006,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R1/Turnip_v26.2.0_R1.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R1_Turnip_v26.2.0_R1.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.2.0-R1_Turnip_v26.2.0_R1.zip",
           "published_at": "2026-04-15T20:35:23Z"
         }
       ]
@@ -740,7 +740,7 @@
           "mirror_name": "v26.1.0_auto_Turnip_New_Autotuner_v26.1.0.zip",
           "size": 3509385,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0_auto/Turnip_New_Autotuner_v26.1.0.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1.0_auto_Turnip_New_Autotuner_v26.1.0.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1.0_auto_Turnip_New_Autotuner_v26.1.0.zip",
           "published_at": "2026-04-03T18:38:37Z"
         }
       ]
@@ -755,7 +755,7 @@
           "mirror_name": "v27.1_Turnip_Gen8_V27.zip",
           "size": 2596211,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.1/Turnip_Gen8_V27.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27.1_Turnip_Gen8_V27.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27.1_Turnip_Gen8_V27.zip",
           "published_at": "2026-03-30T06:39:47Z"
         }
       ]
@@ -770,7 +770,7 @@
           "mirror_name": "26.1.0_r6_Turnip_v26.1.0_R6.zip",
           "size": 3428397,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/26.1.0_r6/Turnip_v26.1.0_R6.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/26.1.0_r6_Turnip_v26.1.0_R6.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/26.1.0_r6_Turnip_v26.1.0_R6.zip",
           "published_at": "2026-03-30T06:33:02Z"
         }
       ]
@@ -785,7 +785,7 @@
           "mirror_name": "v26.1.0-R5_Turnip_v26.1.0_R5.zip",
           "size": 3415025,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0-R5/Turnip_v26.1.0_R5.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1.0-R5_Turnip_v26.1.0_R5.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1.0-R5_Turnip_v26.1.0_R5.zip",
           "published_at": "2026-03-17T20:07:22Z"
         }
       ]
@@ -800,7 +800,7 @@
           "mirror_name": "v863.1_v863.1.zip",
           "size": 17836215,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v863.1/v863.1.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v863.1_v863.1.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v863.1_v863.1.zip",
           "published_at": "2026-03-07T06:29:06Z"
         }
       ]
@@ -815,7 +815,7 @@
           "mirror_name": "v849_v849.zip",
           "size": 18753304,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v849/v849.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v849_v849.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v849_v849.zip",
           "published_at": "2026-03-08T07:41:46Z"
         },
         {
@@ -823,7 +823,7 @@
           "mirror_name": "v849_v849_a6xx.zip",
           "size": 18738855,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v849/v849_a6xx.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v849_v849_a6xx.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v849_v849_a6xx.zip",
           "published_at": "2026-03-08T09:58:26Z"
         }
       ]
@@ -838,7 +838,7 @@
           "mirror_name": "v26.1.2_Turnip_Gen8_V26.zip",
           "size": 2564553,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.2/Turnip_Gen8_V26.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1.2_Turnip_Gen8_V26.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1.2_Turnip_Gen8_V26.zip",
           "published_at": "2026-03-02T19:11:12Z"
         }
       ]
@@ -853,7 +853,7 @@
           "mirror_name": "v26.1.0-R4_Turnip_v26.1.0_R4.zip",
           "size": 3387393,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0-R4/Turnip_v26.1.0_R4.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1.0-R4_Turnip_v26.1.0_R4.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1.0-R4_Turnip_v26.1.0_R4.zip",
           "published_at": "2026-03-01T17:14:33Z"
         }
       ]
@@ -868,7 +868,7 @@
           "mirror_name": "26.1.0v3_Turnip_v26.1.0_R3.zip",
           "size": 3463398,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/26.1.0v3/Turnip_v26.1.0_R3.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/26.1.0v3_Turnip_v26.1.0_R3.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/26.1.0v3_Turnip_v26.1.0_R3.zip",
           "published_at": "2026-02-17T23:50:29Z"
         }
       ]
@@ -883,7 +883,7 @@
           "mirror_name": "v27_Turnip_Gen8_V25.zip",
           "size": 3467755,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27/Turnip_Gen8_V25.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v27_Turnip_Gen8_V25.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v27_Turnip_Gen8_V25.zip",
           "published_at": "2026-02-09T10:07:31Z"
         }
       ]
@@ -898,7 +898,7 @@
           "mirror_name": "v26.1.0_Turnip_Gen8_V24.zip",
           "size": 3460172,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0/Turnip_Gen8_V24.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1.0_Turnip_Gen8_V24.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1.0_Turnip_Gen8_V24.zip",
           "published_at": "2026-02-05T11:56:06Z"
         },
         {
@@ -906,7 +906,7 @@
           "mirror_name": "v26.1.0_Turnip_v26.0.0_Autotuner.zip",
           "size": 3462450,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0/Turnip_v26.0.0_Autotuner.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1.0_Turnip_v26.0.0_Autotuner.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1.0_Turnip_v26.0.0_Autotuner.zip",
           "published_at": "2026-02-05T11:56:05Z"
         },
         {
@@ -914,7 +914,7 @@
           "mirror_name": "v26.1.0_Turnip_v26.1.0_R2.zip",
           "size": 3465787,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0/Turnip_v26.1.0_R2.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1.0_Turnip_v26.1.0_R2.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1.0_Turnip_v26.1.0_R2.zip",
           "published_at": "2026-02-05T11:56:03Z"
         }
       ]
@@ -929,7 +929,7 @@
           "mirror_name": "v26.1_Turnip_v26.0.0_Autotuner.zip",
           "size": 3461872,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1/Turnip_v26.0.0_Autotuner.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1_Turnip_v26.0.0_Autotuner.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1_Turnip_v26.0.0_Autotuner.zip",
           "published_at": "2026-01-28T15:49:43Z"
         },
         {
@@ -937,7 +937,7 @@
           "mirror_name": "v26.1_Turnip_v26.1.0.zip",
           "size": 3437325,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1/Turnip_v26.1.0.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1_Turnip_v26.1.0.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1_Turnip_v26.1.0.zip",
           "published_at": "2026-01-28T15:49:40Z"
         },
         {
@@ -945,7 +945,7 @@
           "mirror_name": "v26.1_Turnip_v26.1.0_a6xx_fix.zip",
           "size": 3438184,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1/Turnip_v26.1.0_a6xx_fix.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v26.1_Turnip_v26.1.0_a6xx_fix.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v26.1_Turnip_v26.1.0_a6xx_fix.zip",
           "published_at": "2026-01-28T15:49:41Z"
         }
       ]
@@ -960,7 +960,7 @@
           "mirror_name": "v23_Turnip_Gen8_V23.zip",
           "size": 3433099,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v23/Turnip_Gen8_V23.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v23_Turnip_Gen8_V23.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v23_Turnip_Gen8_V23.zip",
           "published_at": "2026-01-26T01:47:48Z"
         }
       ]
@@ -975,7 +975,7 @@
           "mirror_name": "m1_Turnip_v26.0.0_M1.zip",
           "size": 3388463,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/m1/Turnip_v26.0.0_M1.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/m1_Turnip_v26.0.0_M1.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/m1_Turnip_v26.0.0_M1.zip",
           "published_at": "2026-01-20T22:24:55Z"
         }
       ]
@@ -990,7 +990,7 @@
           "mirror_name": "v22_Turnip_Gen8_V22.zip",
           "size": 3715103,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v22/Turnip_Gen8_V22.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v22_Turnip_Gen8_V22.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v22_Turnip_Gen8_V22.zip",
           "published_at": "2026-01-19T19:48:40Z"
         }
       ]
@@ -1005,7 +1005,7 @@
           "mirror_name": "v21_Turnip_Gen8_V21.zip",
           "size": 3715282,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v21/Turnip_Gen8_V21.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v21_Turnip_Gen8_V21.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v21_Turnip_Gen8_V21.zip",
           "published_at": "2026-01-19T11:58:12Z"
         }
       ]
@@ -1020,7 +1020,7 @@
           "mirror_name": "v20_Turnip_Gen8_V20.zip",
           "size": 3715673,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v20/Turnip_Gen8_V20.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v20_Turnip_Gen8_V20.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v20_Turnip_Gen8_V20.zip",
           "published_at": "2026-01-16T19:47:46Z"
         }
       ]
@@ -1035,7 +1035,7 @@
           "mirror_name": "v19_Turnip_Gen8_V19.zip",
           "size": 3710902,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v19/Turnip_Gen8_V19.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v19_Turnip_Gen8_V19.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v19_Turnip_Gen8_V19.zip",
           "published_at": "2026-01-15T22:57:20Z"
         }
       ]
@@ -1050,7 +1050,7 @@
           "mirror_name": "v18_Turnip_Gen8_V18.zip",
           "size": 3830768,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v18/Turnip_Gen8_V18.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v18_Turnip_Gen8_V18.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v18_Turnip_Gen8_V18.zip",
           "published_at": "2026-01-15T14:43:21Z"
         }
       ]
@@ -1065,7 +1065,7 @@
           "mirror_name": "v17_Turnip_Gen8_V17.zip",
           "size": 3830466,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v17/Turnip_Gen8_V17.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v17_Turnip_Gen8_V17.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v17_Turnip_Gen8_V17.zip",
           "published_at": "2026-01-14T23:15:03Z"
         }
       ]
@@ -1080,7 +1080,7 @@
           "mirror_name": "v16_Turnip_Gen8_V16.zip",
           "size": 3705855,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v16/Turnip_Gen8_V16.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v16_Turnip_Gen8_V16.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v16_Turnip_Gen8_V16.zip",
           "published_at": "2026-01-14T03:51:28Z"
         }
       ]
@@ -1095,7 +1095,7 @@
           "mirror_name": "v15_Turnip_Gen8_V15.zip",
           "size": 3705530,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v15/Turnip_Gen8_V15.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v15_Turnip_Gen8_V15.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v15_Turnip_Gen8_V15.zip",
           "published_at": "2026-01-13T17:47:06Z"
         }
       ]
@@ -1110,7 +1110,7 @@
           "mirror_name": "v14_Turnip_Gen8_V14.zip",
           "size": 3707704,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v14/Turnip_Gen8_V14.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v14_Turnip_Gen8_V14.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v14_Turnip_Gen8_V14.zip",
           "published_at": "2026-01-13T11:23:23Z"
         }
       ]
@@ -1125,7 +1125,7 @@
           "mirror_name": "v13_Turnip_Gen8_V13.zip",
           "size": 3706058,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v13/Turnip_Gen8_V13.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v13_Turnip_Gen8_V13.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v13_Turnip_Gen8_V13.zip",
           "published_at": "2026-01-13T03:33:08Z"
         }
       ]
@@ -1140,7 +1140,7 @@
           "mirror_name": "v12_Turnip_Gen8_V12.zip",
           "size": 3706555,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v12/Turnip_Gen8_V12.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v12_Turnip_Gen8_V12.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v12_Turnip_Gen8_V12.zip",
           "published_at": "2026-01-12T19:45:10Z"
         }
       ]
@@ -1155,7 +1155,7 @@
           "mirror_name": "v11_Turnip_Gen8_V11.zip",
           "size": 3705848,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v11/Turnip_Gen8_V11.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v11_Turnip_Gen8_V11.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v11_Turnip_Gen8_V11.zip",
           "published_at": "2026-01-12T18:53:44Z"
         }
       ]
@@ -1170,7 +1170,7 @@
           "mirror_name": "v10_Turnip_Gen8_V10+MR.zip",
           "size": 3707358,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v10/Turnip_Gen8_V10%2BMR.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v10_Turnip_Gen8_V10+MR.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v10_Turnip_Gen8_V10+MR.zip",
           "published_at": "2026-01-12T16:06:25Z"
         },
         {
@@ -1178,7 +1178,7 @@
           "mirror_name": "v10_Turnip_Gen8_V10.zip",
           "size": 3706698,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v10/Turnip_Gen8_V10.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v10_Turnip_Gen8_V10.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v10_Turnip_Gen8_V10.zip",
           "published_at": "2026-01-12T16:06:20Z"
         }
       ]
@@ -1193,7 +1193,7 @@
           "mirror_name": "v9_Turnip_Gen8_V9.zip",
           "size": 3708277,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v9/Turnip_Gen8_V9.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/v9_Turnip_Gen8_V9.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/v9_Turnip_Gen8_V9.zip",
           "published_at": "2026-01-12T10:34:57Z"
         }
       ]
@@ -1208,7 +1208,7 @@
           "mirror_name": "Turnip-Gen8-20260110-81f4eb0_Turnip-Gen8-Hacks-81f4eb0.zip",
           "size": 3506813,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-Gen8-20260110-81f4eb0/Turnip-Gen8-Hacks-81f4eb0.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-Gen8-20260110-81f4eb0_Turnip-Gen8-Hacks-81f4eb0.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-Gen8-20260110-81f4eb0_Turnip-Gen8-Hacks-81f4eb0.zip",
           "published_at": "2026-01-10T01:53:16Z"
         }
       ]
@@ -1223,7 +1223,7 @@
           "mirror_name": "Turnip-DXVK-20260111-c15bde8_Turnip_Gen8_V6.zip",
           "size": 3715531,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-DXVK-20260111-c15bde8/Turnip_Gen8_V6.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-DXVK-20260111-c15bde8_Turnip_Gen8_V6.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-DXVK-20260111-c15bde8_Turnip_Gen8_V6.zip",
           "published_at": "2026-01-11T03:23:34Z"
         }
       ]
@@ -1238,7 +1238,7 @@
           "mirror_name": "Turnip-A830-v7-20260111-d858792_Turnip_Gen8_V7.zip",
           "size": 3708321,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-A830-v7-20260111-d858792/Turnip_Gen8_V7.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-A830-v7-20260111-d858792_Turnip_Gen8_V7.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-A830-v7-20260111-d858792_Turnip_Gen8_V7.zip",
           "published_at": "2026-01-11T15:22:30Z"
         }
       ]
@@ -1253,7 +1253,7 @@
           "mirror_name": "Mesa-Main-20260108-5ac41be_Turnip-Main-5ac41be.zip",
           "size": 3451078,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-Main-20260108-5ac41be/Turnip-Main-5ac41be.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-20260108-5ac41be_Turnip-Main-5ac41be.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-20260108-5ac41be_Turnip-Main-5ac41be.zip",
           "published_at": "2026-01-08T01:53:54Z"
         }
       ]
@@ -1268,7 +1268,7 @@
           "mirror_name": "Turnip_performance_Turnip_v26.0.0_dec-31-2025.zip",
           "size": 3606920,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip_performance/Turnip_v26.0.0_dec-31-2025.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip_performance_Turnip_v26.0.0_dec-31-2025.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip_performance_Turnip_v26.0.0_dec-31-2025.zip",
           "published_at": "2025-12-31T13:19:42Z"
         }
       ]
@@ -1283,7 +1283,7 @@
           "mirror_name": "Turnip-Autotuner-20251228-05681ba_Turnip_Autotuner_05681ba.zip",
           "size": 3489729,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-Autotuner-20251228-05681ba/Turnip_Autotuner_05681ba.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-Autotuner-20251228-05681ba_Turnip_Autotuner_05681ba.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-Autotuner-20251228-05681ba_Turnip_Autotuner_05681ba.zip",
           "published_at": "2025-12-28T19:18:37Z"
         }
       ]
@@ -1298,7 +1298,7 @@
           "mirror_name": "26.0.0_Turnip_V26.0.0_Deck.zip",
           "size": 2978570,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/26.0.0/Turnip_V26.0.0_Deck.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/26.0.0_Turnip_V26.0.0_Deck.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/26.0.0_Turnip_V26.0.0_Deck.zip",
           "published_at": "2025-12-26T03:19:18Z"
         }
       ]
@@ -1313,7 +1313,7 @@
           "mirror_name": "Mesa-Main-A6xxFix-20251225-b3c983b_Turnip_V26.0.0_2512.zip",
           "size": 3605229,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-Main-A6xxFix-20251225-b3c983b/Turnip_V26.0.0_2512.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-A6xxFix-20251225-b3c983b_Turnip_V26.0.0_2512.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-A6xxFix-20251225-b3c983b_Turnip_V26.0.0_2512.zip",
           "published_at": "2025-12-25T13:04:25Z"
         }
       ]
@@ -1328,7 +1328,7 @@
           "mirror_name": "Mesa-Main-A6xxFix-20251222-166923b_Turnip_v26.0.0_R2130.zip",
           "size": 3605573,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-Main-A6xxFix-20251222-166923b/Turnip_v26.0.0_R2130.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-A6xxFix-20251222-166923b_Turnip_v26.0.0_R2130.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-A6xxFix-20251222-166923b_Turnip_v26.0.0_R2130.zip",
           "published_at": "2025-12-22T02:00:51Z"
         }
       ]
@@ -1343,7 +1343,7 @@
           "mirror_name": "Turnip-SDK35-A6xx-20251215-01cf905_Turnip_Main_2615.zip",
           "size": 2977845,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-SDK35-A6xx-20251215-01cf905/Turnip_Main_2615.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-SDK35-A6xx-20251215-01cf905_Turnip_Main_2615.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-SDK35-A6xx-20251215-01cf905_Turnip_Main_2615.zip",
           "published_at": "2025-12-15T03:58:02Z"
         }
       ]
@@ -1358,7 +1358,7 @@
           "mirror_name": "Turnip-SDK33-A6xx-20251215-01cf905_Turnip-26_A12SDK33.zip",
           "size": 2847873,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-SDK33-A6xx-20251215-01cf905/Turnip-26_A12SDK33.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-SDK33-A6xx-20251215-01cf905_Turnip-26_A12SDK33.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-SDK33-A6xx-20251215-01cf905_Turnip-26_A12SDK33.zip",
           "published_at": "2025-12-15T03:55:40Z"
         }
       ]
@@ -1373,7 +1373,7 @@
           "mirror_name": "Turnip-PixelyIon-20251214-430a593_Turnip-PixelyIon-tu-newat-430a593.zip",
           "size": 2859648,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-PixelyIon-20251214-430a593/Turnip-PixelyIon-tu-newat-430a593.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-PixelyIon-20251214-430a593_Turnip-PixelyIon-tu-newat-430a593.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-PixelyIon-20251214-430a593_Turnip-PixelyIon-tu-newat-430a593.zip",
           "published_at": "2025-12-14T10:25:13Z"
         }
       ]
@@ -1388,7 +1388,7 @@
           "mirror_name": "Turnip-MR38808-20251213-f13bf85_Turnip_Deck.zip",
           "size": 2978571,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-MR38808-20251213-f13bf85/Turnip_Deck.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-MR38808-20251213-f13bf85_Turnip_Deck.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-MR38808-20251213-f13bf85_Turnip_Deck.zip",
           "published_at": "2025-12-13T21:11:34Z"
         }
       ]
@@ -1403,7 +1403,7 @@
           "mirror_name": "Mesa-Main-A6xxFix-20251210-3b4d2c4_turnip_main_20251210_3b4d2c4_a6xx_fix.zip",
           "size": 3441569,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-Main-A6xxFix-20251210-3b4d2c4/turnip_main_20251210_3b4d2c4_a6xx_fix.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-A6xxFix-20251210-3b4d2c4_turnip_main_20251210_3b4d2c4_a6xx_fix.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-A6xxFix-20251210-3b4d2c4_turnip_main_20251210_3b4d2c4_a6xx_fix.zip",
           "published_at": "2025-12-10T10:00:00Z"
         }
       ]
@@ -1418,7 +1418,7 @@
           "mirror_name": "Mesa-Main-20251210-8b1340a_Turnip-Main-8b1340a.zip",
           "size": 3441149,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-Main-20251210-8b1340a/Turnip-Main-8b1340a.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-20251210-8b1340a_Turnip-Main-8b1340a.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-20251210-8b1340a_Turnip-Main-8b1340a.zip",
           "published_at": "2025-12-10T10:28:57Z"
         }
       ]
@@ -1433,7 +1433,7 @@
           "mirror_name": "Turnip-Release-281125_Turnip-281125.zip",
           "size": 2828366,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-Release-281125/Turnip-281125.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-Release-281125_Turnip-281125.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-Release-281125_Turnip-281125.zip",
           "published_at": "2025-11-28T12:20:22Z"
         },
         {
@@ -1441,7 +1441,7 @@
           "mirror_name": "Turnip-Release-281125_Turnip-a6xx-1125.zip",
           "size": 2828480,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-Release-281125/Turnip-a6xx-1125.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-Release-281125_Turnip-a6xx-1125.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-Release-281125_Turnip-a6xx-1125.zip",
           "published_at": "2025-11-28T12:20:22Z"
         },
         {
@@ -1449,7 +1449,7 @@
           "mirror_name": "Turnip-Release-281125_Turnip-OneUI-1125.zip",
           "size": 2828769,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-Release-281125/Turnip-OneUI-1125.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Turnip-Release-281125_Turnip-OneUI-1125.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Turnip-Release-281125_Turnip-OneUI-1125.zip",
           "published_at": "2025-11-28T12:20:22Z"
         }
       ]
@@ -1464,7 +1464,7 @@
           "mirror_name": "Mesa-Main-VK14-A6xx-MR35894-20251116-a18fbd7_turnip_20251116_a18fbd7_vk14_a6xx_mr35894.zip",
           "size": 3372897,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-Main-VK14-A6xx-MR35894-20251116-a18fbd7/turnip_20251116_a18fbd7_vk14_a6xx_mr35894.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-VK14-A6xx-MR35894-20251116-a18fbd7_turnip_20251116_a18fbd7_vk14_a6xx_mr35894.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-Main-VK14-A6xx-MR35894-20251116-a18fbd7_turnip_20251116_a18fbd7_vk14_a6xx_mr35894.zip",
           "published_at": "2025-11-16T09:23:57Z"
         }
       ]
@@ -1479,7 +1479,7 @@
           "mirror_name": "PixelyIon-20251029-cf8e1b81a63_turnip_20251029_cf8e1b81a63.zip",
           "size": 3409737,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/PixelyIon-20251029-cf8e1b81a63/turnip_20251029_cf8e1b81a63.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/PixelyIon-20251029-cf8e1b81a63_turnip_20251029_cf8e1b81a63.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/PixelyIon-20251029-cf8e1b81a63_turnip_20251029_cf8e1b81a63.zip",
           "published_at": "2025-10-29T21:58:49Z"
         }
       ]
@@ -1494,7 +1494,7 @@
           "mirror_name": "Mesa-20251101-2e8b89e_turnip_20251101_2e8b89e.zip",
           "size": 3404781,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-20251101-2e8b89e/turnip_20251101_2e8b89e.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251101-2e8b89e_turnip_20251101_2e8b89e.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251101-2e8b89e_turnip_20251101_2e8b89e.zip",
           "published_at": "2025-11-01T05:46:09Z"
         },
         {
@@ -1502,7 +1502,7 @@
           "mirror_name": "Mesa-20251101-2e8b89e_turnip_20251101_2e8b89ec60f_oneui.zip",
           "size": 3404914,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-20251101-2e8b89e/turnip_20251101_2e8b89ec60f_oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251101-2e8b89e_turnip_20251101_2e8b89ec60f_oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251101-2e8b89e_turnip_20251101_2e8b89ec60f_oneui.zip",
           "published_at": "2025-11-01T05:46:09Z"
         }
       ]
@@ -1517,7 +1517,7 @@
           "mirror_name": "Mesa-20251028-32b646c_turnip_20251028_32b646c.zip",
           "size": 3392427,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-20251028-32b646c/turnip_20251028_32b646c.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251028-32b646c_turnip_20251028_32b646c.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251028-32b646c_turnip_20251028_32b646c.zip",
           "published_at": "2025-10-28T20:00:48Z"
         },
         {
@@ -1525,7 +1525,7 @@
           "mirror_name": "Mesa-20251028-32b646c_turnip_20251028_ea24dce5e37_oneui.zip",
           "size": 3404925,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-20251028-32b646c/turnip_20251028_ea24dce5e37_oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251028-32b646c_turnip_20251028_ea24dce5e37_oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251028-32b646c_turnip_20251028_ea24dce5e37_oneui.zip",
           "published_at": "2025-10-28T20:00:48Z"
         }
       ]
@@ -1540,7 +1540,7 @@
           "mirror_name": "Mesa-20251025-74afb20_turnip_20251025_74afb20.zip",
           "size": 3391710,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-20251025-74afb20/turnip_20251025_74afb20.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251025-74afb20_turnip_20251025_74afb20.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251025-74afb20_turnip_20251025_74afb20.zip",
           "published_at": "2025-10-25T21:59:07Z"
         },
         {
@@ -1548,7 +1548,7 @@
           "mirror_name": "Mesa-20251025-74afb20_turnip_20251025_74afb200d36_oneui.zip",
           "size": 3390780,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-20251025-74afb20/turnip_20251025_74afb200d36_oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251025-74afb20_turnip_20251025_74afb200d36_oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251025-74afb20_turnip_20251025_74afb200d36_oneui.zip",
           "published_at": "2025-10-25T21:59:07Z"
         }
       ]
@@ -1563,7 +1563,7 @@
           "mirror_name": "Mesa-20251022-ff51e6d_turnip_20251022_ade4ee9aae2_danil.zip",
           "size": 3405576,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-20251022-ff51e6d/turnip_20251022_ade4ee9aae2_danil.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251022-ff51e6d_turnip_20251022_ade4ee9aae2_danil.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251022-ff51e6d_turnip_20251022_ade4ee9aae2_danil.zip",
           "published_at": "2025-10-22T18:27:53Z"
         },
         {
@@ -1571,7 +1571,7 @@
           "mirror_name": "Mesa-20251022-ff51e6d_turnip_20251022_ff51e6d.zip",
           "size": 3386381,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-20251022-ff51e6d/turnip_20251022_ff51e6d.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251022-ff51e6d_turnip_20251022_ff51e6d.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251022-ff51e6d_turnip_20251022_ff51e6d.zip",
           "published_at": "2025-10-22T18:27:53Z"
         },
         {
@@ -1579,7 +1579,7 @@
           "mirror_name": "Mesa-20251022-ff51e6d_turnip_20251022_ff51e6dc9ed_oneui.zip",
           "size": 3385731,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Mesa-20251022-ff51e6d/turnip_20251022_ff51e6dc9ed_oneui.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251022-ff51e6d_turnip_20251022_ff51e6dc9ed_oneui.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/Mesa-20251022-ff51e6d_turnip_20251022_ff51e6dc9ed_oneui.zip",
           "published_at": "2025-10-22T18:27:53Z"
         }
       ]
@@ -1594,7 +1594,7 @@
           "mirror_name": "26_0_0_e38491eb185_ubwc_hint_turnip_20251022_26_0_0_ubwc_hint.zip",
           "size": 3385945,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/26_0_0_e38491eb185_ubwc_hint/turnip_20251022_26_0_0_ubwc_hint.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/26_0_0_e38491eb185_ubwc_hint_turnip_20251022_26_0_0_ubwc_hint.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/26_0_0_e38491eb185_ubwc_hint_turnip_20251022_26_0_0_ubwc_hint.zip",
           "published_at": "2025-10-22T17:18:10Z"
         }
       ]
@@ -1609,7 +1609,7 @@
           "mirror_name": "26_0_0_cc1d942727c_Turnip-R1-26.0.0.zip",
           "size": 3522828,
           "original_url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/26_0_0_cc1d942727c/Turnip-R1-26.0.0.zip",
-          "mirror_url": "https://github.com/The412Banner/Nightlies/releases/download/stevenmxz-drivers/26_0_0_cc1d942727c_Turnip-R1-26.0.0.zip",
+          "mirror_url": "https://github.com/sad25kag/Nightlies/releases/download/stevenmxz-drivers/26_0_0_cc1d942727c_Turnip-R1-26.0.0.zip",
           "published_at": "2025-10-20T16:40:59Z"
         }
       ]
