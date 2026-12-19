@@ -1,14 +1,23 @@
 {
-  "triggered_at": "2026-12-19T07:34:38Z",
+  "triggered_at": "2026-12-19T13:55:12Z",
   "changed": [
+    {
+      "repo": "ptitSeb/box64",
+      "name": "Box64 (Official)",
+      "old": "14bc474",
+      "new": "a030bb6",
+      "full": "a030bb637c77be1d774451656e5a1bfd7609bdcd",
+      "msg": "[WOA] Fixed Box64EC native NtContinue on WoA (#4908)",
+      "date": "2026-12-19T07:47:29Z"
+    },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "d2f5f1e",
-      "new": "286939e",
-      "full": "286939ec6c4f91e58e412df21f233f079142d02e",
-      "msg": "zink: Keep the Vulkan loader rpath when installing libgallium",
-      "date": "2026-12-19T06:36:24.000+00:00"
+      "old": "286939e",
+      "new": "c3d4571",
+      "full": "c3d4571baa171bbab761008e3561b4fb02241ac9",
+      "msg": "nir: remove fdph as a core opcode",
+      "date": "2026-12-19T13:06:59.000+00:00"
     }
   ]
 }
