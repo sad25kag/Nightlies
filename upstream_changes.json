@@ -1,14 +1,14 @@
 {
-  "triggered_at": "2026-12-18T21:51:59Z",
+  "triggered_at": "2026-12-19T01:03:40Z",
   "changed": [
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "c316799",
-      "new": "b4028af",
-      "full": "b4028af63032724a2b9d53e27e0b6226f9453d32",
-      "msg": "nir/opt_reassociate: skip if sort_by_rank=false and CSE heuristic fails",
-      "date": "2026-12-18T21:05:57.000+00:00"
+      "old": "b4028af",
+      "new": "d2f5f1e",
+      "full": "d2f5f1ee1ecbc67a38ae11231d993c22c271adf3",
+      "msg": "panfrost: lower coarse derivatives in NIR",
+      "date": "2026-12-19T00:43:27.000+00:00"
     }
   ]
 }
