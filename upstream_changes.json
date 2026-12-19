@@ -1,23 +1,23 @@
 {
-  "triggered_at": "2026-12-19T13:55:12Z",
+  "triggered_at": "2026-12-19T18:10:04Z",
   "changed": [
     {
       "repo": "ptitSeb/box64",
       "name": "Box64 (Official)",
-      "old": "14bc474",
-      "new": "a030bb6",
-      "full": "a030bb637c77be1d774451656e5a1bfd7609bdcd",
-      "msg": "[WOA] Fixed Box64EC native NtContinue on WoA (#4908)",
-      "date": "2026-12-19T07:47:29Z"
+      "old": "a030bb6",
+      "new": "e3770c0",
+      "full": "e3770c0bd2cd195e7dc824d6e6689fffccfe9e55",
+      "msg": "[WOA] Improved dynarec fallback on Windows on Arm (#4909)",
+      "date": "2026-12-19T17:56:32Z"
     },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "286939e",
-      "new": "c3d4571",
-      "full": "c3d4571baa171bbab761008e3561b4fb02241ac9",
-      "msg": "nir: remove fdph as a core opcode",
-      "date": "2026-12-19T13:06:59.000+00:00"
+      "old": "c3d4571",
+      "new": "9c1bd6b",
+      "full": "9c1bd6b81a479a84b9a4fc8ff804a6c226e2ca47",
+      "msg": "jay: optimize a pattern in the BVH encode kernel",
+      "date": "2026-12-19T17:39:48.000+00:00"
     }
   ]
 }
