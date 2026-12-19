@@ -7,27 +7,27 @@
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-38745ef57-Native",
+    "verName": "Box64-0.4.5-24071427e-Native",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-38745ef57-Native.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-24071427e-Native.wcp"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-38745ef57-Native",
+    "verName": "Box64-0.4.5-24071427e-Native",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-38745ef57-Native.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-24071427e-Native.zip"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-ba61ba00b-Bionic",
+    "verName": "Box64-0.4.5-e63699035-Bionic",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-ba61ba00b-Bionic.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-e63699035-Bionic.wcp"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-ba61ba00b-Bionic",
+    "verName": "Box64-0.4.5-e63699035-Bionic",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-ba61ba00b-Bionic.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-e63699035-Bionic.zip"
   },
   {
     "type": "Box64",
@@ -199,15 +199,15 @@
   },
   {
     "type": "WOWBox64",
-    "verName": "WOWBox64-0.4.5-2916802d4",
+    "verName": "WOWBox64-0.4.5-99f6972fa",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-2916802d4.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-99f6972fa.wcp"
   },
   {
     "type": "WOWBox64",
-    "verName": "WOWBox64-0.4.5-2916802d4",
+    "verName": "WOWBox64-0.4.5-99f6972fa",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-2916802d4.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-99f6972fa.zip"
   },
   {
     "type": "WOWBox64",
