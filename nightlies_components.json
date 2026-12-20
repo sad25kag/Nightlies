@@ -7,63 +7,63 @@
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-70f46b16e-Native",
+    "verName": "Box64-0.4.5-2bd9144b8-Native",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-70f46b16e-Native.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-2bd9144b8-Native.wcp"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-70f46b16e-Native",
+    "verName": "Box64-0.4.5-2bd9144b8-Native",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-70f46b16e-Native.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-2bd9144b8-Native.zip"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-d6751e262-Bionic",
+    "verName": "Box64-0.4.5-bb768fee7-Bionic",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-d6751e262-Bionic.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-bb768fee7-Bionic.wcp"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-d6751e262-Bionic",
+    "verName": "Box64-0.4.5-bb768fee7-Bionic",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-d6751e262-Bionic.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-bb768fee7-Bionic.zip"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-Hybrid-3f6699e5c-Bionic",
+    "verName": "Box64-0.4.5-Hybrid-f72ed4e38-Bionic",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-Hybrid-3f6699e5c-Bionic.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-Hybrid-f72ed4e38-Bionic.wcp"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-Hybrid-3f6699e5c-Bionic",
+    "verName": "Box64-0.4.5-Hybrid-f72ed4e38-Bionic",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-Hybrid-3f6699e5c-Bionic.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-Hybrid-f72ed4e38-Bionic.zip"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-Hybrid-3f6699e5c-Native",
+    "verName": "Box64-0.4.5-Hybrid-f72ed4e38-Native",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-Hybrid-3f6699e5c-Native.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-Hybrid-f72ed4e38-Native.wcp"
   },
   {
     "type": "Box64",
-    "verName": "Box64-0.4.5-Hybrid-3f6699e5c-Native",
+    "verName": "Box64-0.4.5-Hybrid-f72ed4e38-Native",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-Hybrid-3f6699e5c-Native.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64-0.4.5-Hybrid-f72ed4e38-Native.zip"
   },
   {
     "type": "Box64EC",
-    "verName": "Box64EC-0.4.5-3f6699e5c-experimental",
+    "verName": "Box64EC-0.4.5-f72ed4e38-experimental",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64EC-0.4.5-3f6699e5c-experimental.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64EC-0.4.5-f72ed4e38-experimental.wcp"
   },
   {
     "type": "Box64EC",
-    "verName": "Box64EC-0.4.5-3f6699e5c-experimental",
+    "verName": "Box64EC-0.4.5-f72ed4e38-experimental",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64EC-0.4.5-3f6699e5c-experimental.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/Box64EC-0.4.5-f72ed4e38-experimental.zip"
   },
   {
     "type": "D7VK",
@@ -79,27 +79,27 @@
   },
   {
     "type": "DXVK",
-    "verName": "DXVK-ARM64EC-v3.2.1-gplasync-arm64ec-882df465",
+    "verName": "DXVK-ARM64EC-v3.2.1-gplasync-arm64ec-104cf5c7",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/DXVK-ARM64EC-v3.2.1-gplasync-arm64ec-882df465.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/DXVK-ARM64EC-v3.2.1-gplasync-arm64ec-104cf5c7.wcp"
   },
   {
     "type": "DXVK",
-    "verName": "DXVK-ARM64EC-v3.2.1-gplasync-arm64ec-882df465",
+    "verName": "DXVK-ARM64EC-v3.2.1-gplasync-arm64ec-104cf5c7",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/DXVK-ARM64EC-v3.2.1-gplasync-arm64ec-882df465.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/DXVK-ARM64EC-v3.2.1-gplasync-arm64ec-104cf5c7.zip"
   },
   {
     "type": "DXVK",
-    "verName": "dxvk-gplasync-882df465",
+    "verName": "dxvk-gplasync-104cf5c7",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/dxvk-gplasync-882df465.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/dxvk-gplasync-104cf5c7.wcp"
   },
   {
     "type": "DXVK",
-    "verName": "dxvk-gplasync-882df465",
+    "verName": "dxvk-gplasync-104cf5c7",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/dxvk-gplasync-882df465.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/dxvk-gplasync-104cf5c7.zip"
   },
   {
     "type": "DXVK",
@@ -127,39 +127,39 @@
   },
   {
     "type": "FEXCore",
-    "verName": "FEX-2612+61-Nightly-9e48af430-PPA-unix",
+    "verName": "FEX-2612+63-Nightly-6fa382e58-PPA-unix",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+61-Nightly-9e48af430-PPA-unix.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+63-Nightly-6fa382e58-PPA-unix.wcp"
   },
   {
     "type": "FEXCore",
-    "verName": "FEX-2612+61-Nightly-9e48af430-PPA",
+    "verName": "FEX-2612+63-Nightly-6fa382e58-PPA",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+61-Nightly-9e48af430-PPA.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+63-Nightly-6fa382e58-PPA.wcp"
   },
   {
     "type": "FEXCore",
-    "verName": "FEX-2612+61-Nightly-9e48af430-PPA",
+    "verName": "FEX-2612+63-Nightly-6fa382e58-PPA",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+61-Nightly-9e48af430-PPA.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+63-Nightly-6fa382e58-PPA.zip"
   },
   {
     "type": "FEXCore",
-    "verName": "FEX-2612+61-Nightly-9e48af430-unix",
+    "verName": "FEX-2612+63-Nightly-6fa382e58-unix",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+61-Nightly-9e48af430-unix.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+63-Nightly-6fa382e58-unix.wcp"
   },
   {
     "type": "FEXCore",
-    "verName": "FEX-2612+61-Nightly-9e48af430",
+    "verName": "FEX-2612+63-Nightly-6fa382e58",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+61-Nightly-9e48af430.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+63-Nightly-6fa382e58.wcp"
   },
   {
     "type": "FEXCore",
-    "verName": "FEX-2612+61-Nightly-9e48af430",
+    "verName": "FEX-2612+63-Nightly-6fa382e58",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+61-Nightly-9e48af430.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/FEX-2612+63-Nightly-6fa382e58.zip"
   },
   {
     "type": "FEXCore",
@@ -199,27 +199,27 @@
   },
   {
     "type": "WOWBox64",
-    "verName": "WOWBox64-0.4.5-d6751e262",
+    "verName": "WOWBox64-0.4.5-6aab424d6",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-d6751e262.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-6aab424d6.wcp"
   },
   {
     "type": "WOWBox64",
-    "verName": "WOWBox64-0.4.5-d6751e262",
+    "verName": "WOWBox64-0.4.5-6aab424d6",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-d6751e262.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-6aab424d6.zip"
   },
   {
     "type": "WOWBox64",
-    "verName": "WOWBox64-0.4.5-Hybrid-3f6699e5c",
+    "verName": "WOWBox64-0.4.5-Hybrid-f72ed4e38",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-Hybrid-3f6699e5c.wcp"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-Hybrid-f72ed4e38.wcp"
   },
   {
     "type": "WOWBox64",
-    "verName": "WOWBox64-0.4.5-Hybrid-3f6699e5c",
+    "verName": "WOWBox64-0.4.5-Hybrid-f72ed4e38",
     "verCode": "0",
-    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-Hybrid-3f6699e5c.zip"
+    "remoteUrl": "https://github.com/sad25kag/Nightlies/releases/download/nightly-latest/WOWBox64-0.4.5-Hybrid-f72ed4e38.zip"
   },
   {
     "type": "GpuDriver",
