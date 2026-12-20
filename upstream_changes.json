@@ -1,23 +1,23 @@
 {
-  "triggered_at": "2026-12-20T17:01:45Z",
+  "triggered_at": "2026-12-20T21:14:36Z",
   "changed": [
     {
       "repo": "ptitSeb/box64",
       "name": "Box64 (Official)",
-      "old": "f72ed4e",
-      "new": "e0de264",
-      "full": "e0de264bf9cdae4c2d3cd7060ed5c4ae1616c645",
-      "msg": "[WIN32] Ported hardware breakpoints (#4920)",
-      "date": "2026-12-20T16:02:35Z"
+      "old": "e0de264",
+      "new": "eebb439",
+      "full": "eebb439a2621777a9a90df1de3e0e3d296e5b7de",
+      "msg": "[RCFILE] Allow workaround for Sonic and Styx on other platforms (#4924)",
+      "date": "2026-12-20T20:28:47Z"
     },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "2cb8e8d",
-      "new": "3330365",
-      "full": "3330365c239819d7be054920f5d0485bed909b89",
-      "msg": "nvk/ci: introduce a cut-down ad107-vkcts job",
-      "date": "2026-12-20T12:12:45.000+00:00"
+      "old": "3330365",
+      "new": "3d8cf51",
+      "full": "3d8cf514edb55209111fbda3dbc6d6cb48717af0",
+      "msg": "jay: Filter out header and position from inputs_read",
+      "date": "2026-12-20T19:23:12.000+00:00"
     }
   ]
 }
