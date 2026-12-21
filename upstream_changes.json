@@ -1,23 +1,23 @@
 {
-  "triggered_at": "2026-12-20T21:14:36Z",
+  "triggered_at": "2026-12-21T00:58:33Z",
   "changed": [
     {
       "repo": "ptitSeb/box64",
       "name": "Box64 (Official)",
-      "old": "e0de264",
-      "new": "eebb439",
-      "full": "eebb439a2621777a9a90df1de3e0e3d296e5b7de",
-      "msg": "[RCFILE] Allow workaround for Sonic and Styx on other platforms (#4924)",
-      "date": "2026-12-20T20:28:47Z"
+      "old": "eebb439",
+      "new": "b954f7d",
+      "full": "b954f7d9fb1667329198e9b2f34c37b4df55cc0a",
+      "msg": "[WOW64] Revalidated translated code when pages are reset (#4925)",
+      "date": "2026-12-20T22:11:40Z"
     },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "3330365",
-      "new": "3d8cf51",
-      "full": "3d8cf514edb55209111fbda3dbc6d6cb48717af0",
-      "msg": "jay: Filter out header and position from inputs_read",
-      "date": "2026-12-20T19:23:12.000+00:00"
+      "old": "3d8cf51",
+      "new": "116fd76",
+      "full": "116fd763a9c37eb13ad8988f5b90e6fd9a0f28bf",
+      "msg": "pvr, pco: gate 2D view of 3D tex op behind sampler2DViewOf3D",
+      "date": "2026-12-20T23:00:41.000+00:00"
     }
   ]
 }
