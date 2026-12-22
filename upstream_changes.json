@@ -1,23 +1,23 @@
 {
-  "triggered_at": "2026-12-22T07:23:18Z",
+  "triggered_at": "2026-12-22T21:16:06Z",
   "changed": [
     {
       "repo": "ptitSeb/box64",
       "name": "Box64 (Official)",
-      "old": "9093835",
-      "new": "d2988e6",
-      "full": "d2988e65a24726e0def35ec41a7eda1aefb6e85e",
-      "msg": "[DOCS] Added missing translations (#4934)",
-      "date": "2026-12-22T07:07:30Z"
+      "old": "d2988e6",
+      "new": "526c317",
+      "full": "526c317621afb3b3eecda2cf57cef76706a341c7",
+      "msg": "Better handling of HBP",
+      "date": "2026-12-22T17:36:29Z"
     },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "f5b314d",
-      "new": "2cbc51c",
-      "full": "2cbc51c8be900172a1f1ef54d6e67c5416e1b11f",
-      "msg": "glx/apple: Run xp_init once, from one thread at a time",
-      "date": "2026-12-22T06:34:19.000+00:00"
+      "old": "2cbc51c",
+      "new": "8d26bcc",
+      "full": "8d26bccd9d8a072d6c22c838d2b8cc0775a0f992",
+      "msg": "brw/anv: Use native SIMD32 TraceRay for efficient 64bit mode queries",
+      "date": "2026-12-22T20:03:54.000+00:00"
     }
   ]
 }
