@@ -1,14 +1,23 @@
 {
-  "triggered_at": "2026-12-22T00:10:55Z",
+  "triggered_at": "2026-12-22T07:23:18Z",
   "changed": [
+    {
+      "repo": "ptitSeb/box64",
+      "name": "Box64 (Official)",
+      "old": "9093835",
+      "new": "d2988e6",
+      "full": "d2988e65a24726e0def35ec41a7eda1aefb6e85e",
+      "msg": "[DOCS] Added missing translations (#4934)",
+      "date": "2026-12-22T07:07:30Z"
+    },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "05a72d9",
-      "new": "f5b314d",
-      "full": "f5b314d7e32c9c501700d54cb0204f39627680d0",
-      "msg": "nvk,nak,util: Use the util shader stats helpers for NAK",
-      "date": "2026-12-21T23:29:41.000+00:00"
+      "old": "f5b314d",
+      "new": "2cbc51c",
+      "full": "2cbc51c8be900172a1f1ef54d6e67c5416e1b11f",
+      "msg": "glx/apple: Run xp_init once, from one thread at a time",
+      "date": "2026-12-22T06:34:19.000+00:00"
     }
   ]
 }
