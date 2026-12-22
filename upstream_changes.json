@@ -1,23 +1,14 @@
 {
-  "triggered_at": "2026-12-21T17:40:51Z",
+  "triggered_at": "2026-12-22T00:10:55Z",
   "changed": [
-    {
-      "repo": "ptitSeb/box64",
-      "name": "Box64 (Official)",
-      "old": "b954f7d",
-      "new": "9093835",
-      "full": "909383569757d3fcac67df4b38ee9888f08ef5bf",
-      "msg": "[WOA] Added a hack to prevent stack corruption (#4931)",
-      "date": "2026-12-21T07:34:19Z"
-    },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "a944162",
-      "new": "05a72d9",
-      "full": "05a72d92000b03034952e0216239ebdf4abb4503",
-      "msg": "va: Fix infinite loop in av1_uvlc",
-      "date": "2026-12-21T16:35:58.000+00:00"
+      "old": "05a72d9",
+      "new": "f5b314d",
+      "full": "f5b314d7e32c9c501700d54cb0204f39627680d0",
+      "msg": "nvk,nak,util: Use the util shader stats helpers for NAK",
+      "date": "2026-12-21T23:29:41.000+00:00"
     }
   ]
 }
