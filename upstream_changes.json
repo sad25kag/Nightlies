@@ -1,14 +1,14 @@
 {
-  "triggered_at": "2026-12-24T17:08:05Z",
+  "triggered_at": "2026-12-24T22:35:17Z",
   "changed": [
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "37685b9",
-      "new": "3782594",
-      "full": "378259423449d7b45f335ae4c6b4b7d10ba61549",
-      "msg": "v3d: enable sample rate shading on V3D 7.1.10",
-      "date": "2026-12-24T11:11:39.000+01:00"
+      "old": "3782594",
+      "new": "3577aa1",
+      "full": "3577aa11a57349f6f41aa58486e320327d8c5a8c",
+      "msg": "glx/apple: Update the CGL context after attaching a legacy surface",
+      "date": "2026-12-24T14:01:08.000-08:00"
     }
   ]
 }
