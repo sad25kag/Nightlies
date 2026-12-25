@@ -1,14 +1,14 @@
 {
-  "triggered_at": "2026-12-24T22:35:17Z",
+  "triggered_at": "2026-12-25T02:55:28Z",
   "changed": [
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "3782594",
-      "new": "3577aa1",
-      "full": "3577aa11a57349f6f41aa58486e320327d8c5a8c",
-      "msg": "glx/apple: Update the CGL context after attaching a legacy surface",
-      "date": "2026-12-24T14:01:08.000-08:00"
+      "old": "3577aa1",
+      "new": "14add24",
+      "full": "14add24d6bee5c73feec77925fec4059091baf05",
+      "msg": "glx/apple: Hide a window surface when its last context releases it",
+      "date": "2026-12-24T23:36:44.000+00:00"
     }
   ]
 }
