@@ -1,14 +1,23 @@
 {
-  "triggered_at": "2026-12-26T16:04:35Z",
+  "triggered_at": "2026-12-26T20:40:11Z",
   "changed": [
+    {
+      "repo": "ptitSeb/box64",
+      "name": "Box64 (Official)",
+      "old": "1ae1ea7",
+      "new": "1b6d5dc",
+      "full": "1b6d5dc9b2bf0072366ef895b088332c8495c54a",
+      "msg": "[BOX32] Fix timerfd_settime signature to convert full struct itimerspec (#4982)",
+      "date": "2026-12-26T20:29:20Z"
+    },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "31ffcd5",
-      "new": "83f308a",
-      "full": "83f308a58e9c16c5730690944be77f639149bb1d",
-      "msg": "anv: Re-enable page faults by default",
-      "date": "2026-12-26T14:16:24.000+02:00"
+      "old": "83f308a",
+      "new": "436a827",
+      "full": "436a8277d6135b206d3eef3cb6a895daf84cb8bd",
+      "msg": "glx/apple: Hide a window surface's layer instead of ordering it out",
+      "date": "2026-12-26T11:17:59.000-08:00"
     }
   ]
 }
