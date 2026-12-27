@@ -1,23 +1,23 @@
 {
-  "triggered_at": "2026-12-26T20:40:11Z",
+  "triggered_at": "2026-12-27T00:25:04Z",
   "changed": [
     {
       "repo": "ptitSeb/box64",
       "name": "Box64 (Official)",
-      "old": "1ae1ea7",
-      "new": "1b6d5dc",
-      "full": "1b6d5dc9b2bf0072366ef895b088332c8495c54a",
-      "msg": "[BOX32] Fix timerfd_settime signature to convert full struct itimerspec (#4982)",
-      "date": "2026-12-26T20:29:20Z"
+      "old": "1b6d5dc",
+      "new": "f6182e5",
+      "full": "f6182e5aafc5ebb8e29d0e52f437e1a62e095b3f",
+      "msg": "[BOX32] Fix strtoq endptr signature to convert 32-bit char** safely (#4984)",
+      "date": "2026-12-26T21:16:11Z"
     },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "83f308a",
-      "new": "436a827",
-      "full": "436a8277d6135b206d3eef3cb6a895daf84cb8bd",
-      "msg": "glx/apple: Hide a window surface's layer instead of ordering it out",
-      "date": "2026-12-26T11:17:59.000-08:00"
+      "old": "436a827",
+      "new": "b523374",
+      "full": "b5233740dc5665fc725a2839f89a6ff3cae930b2",
+      "msg": "apple: Split the Apple platform code by dependency",
+      "date": "2026-12-26T13:10:01.000-08:00"
     }
   ]
 }
