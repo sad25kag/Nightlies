@@ -1,23 +1,14 @@
 {
-  "triggered_at": "2026-12-29T00:31:06Z",
+  "triggered_at": "2026-12-29T07:56:36Z",
   "changed": [
-    {
-      "repo": "FEX-Emu/FEX",
-      "name": "FEX",
-      "old": "7a1cbc1",
-      "new": "8e471a8",
-      "full": "8e471a8be34f38c0a585257e6177caeb2f67a980",
-      "msg": "Merge pull request #6247 from laplante-sean/main",
-      "date": "2026-12-28T18:25:15Z"
-    },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "3942883",
-      "new": "44a9ebb",
-      "full": "44a9ebbe9aaeace0453740a28a2db275d8d0604d",
-      "msg": "freedreno/registers: Add MEMSIZEPERITEM max size comment",
-      "date": "2026-12-28T21:39:07.000+00:00"
+      "old": "44a9ebb",
+      "new": "2543f83",
+      "full": "2543f83fc71706be511672d19764307768c3fc19",
+      "msg": "crocus: don't read pipe_surface templates as crocus_surface in clears",
+      "date": "2026-12-28T22:26:08.000-08:00"
     }
   ]
 }
