@@ -1,14 +1,32 @@
 {
-  "triggered_at": "2026-12-29T07:56:36Z",
+  "triggered_at": "2026-12-29T16:20:52Z",
   "changed": [
+    {
+      "repo": "ptitSeb/box64",
+      "name": "Box64 (Official)",
+      "old": "e273803",
+      "new": "da7b268",
+      "full": "da7b2685679f678a01fe9bdcf5e8159e97ac8b3c",
+      "msg": "[BOX64EC] Check only the page of a new block for execute rights (#5045)",
+      "date": "2026-12-29T15:10:49Z"
+    },
+    {
+      "repo": "doitsujin/dxvk",
+      "name": "DXVK",
+      "old": "104cf5c",
+      "new": "a7345f7",
+      "full": "a7345f71f16556deadb4cb3afa4f284e5c976c0c",
+      "msg": "[util] Add Qualcomm/Turnip to the Far Cry 3 and 4 configs",
+      "date": "2026-12-29T10:41:56Z"
+    },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "44a9ebb",
-      "new": "2543f83",
-      "full": "2543f83fc71706be511672d19764307768c3fc19",
-      "msg": "crocus: don't read pipe_surface templates as crocus_surface in clears",
-      "date": "2026-12-28T22:26:08.000-08:00"
+      "old": "2543f83",
+      "new": "d25ecf2",
+      "full": "d25ecf283dbb359c666ef8631a10958a4df86bf5",
+      "msg": "intel/compiler: fixup brw_nir_opt_systolic_vectorize",
+      "date": "2026-12-29T16:28:51.000+02:00"
     }
   ]
 }
