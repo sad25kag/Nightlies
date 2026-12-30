@@ -1,23 +1,23 @@
 {
-  "triggered_at": "2026-12-30T03:18:06Z",
+  "triggered_at": "2026-12-30T11:38:03Z",
   "changed": [
     {
       "repo": "FEX-Emu/FEX",
       "name": "FEX",
-      "old": "8e471a8",
-      "new": "277c6c2",
-      "full": "277c6c2c4fc6ceedca5143a10df9a0301405a2a7",
-      "msg": "Merge pull request #6263 from wsxarcher/fix-signal",
-      "date": "2026-12-30T01:39:31Z"
+      "old": "277c6c2",
+      "new": "77f8921",
+      "full": "77f89219b6ee5ad2b8416ed096a0b2165eea3f5a",
+      "msg": "Merge pull request #6269 from pthariensflame/instructioncountci-manual-encode-re",
+      "date": "2026-12-30T07:41:16Z"
     },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "f31412a",
-      "new": "3fd4d5d",
-      "full": "3fd4d5d5afb34225519800c228ab459b39d06d32",
-      "msg": "radv: queue the waits before applying sparse binds",
-      "date": "2026-12-29T18:19:08.000-05:00"
+      "old": "3fd4d5d",
+      "new": "11acc2d",
+      "full": "11acc2d99cef114895f1bdf1727a84bfa4de043d",
+      "msg": "ir3/analyze_ubo_ranges: take global BASE into account",
+      "date": "2026-12-30T08:59:22.000+00:00"
     }
   ]
 }
