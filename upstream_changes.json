@@ -1,32 +1,23 @@
 {
-  "triggered_at": "2026-12-30T19:11:00Z",
+  "triggered_at": "2026-12-31T00:55:11Z",
   "changed": [
     {
       "repo": "ptitSeb/box64",
       "name": "Box64 (Official)",
-      "old": "da7b268",
-      "new": "7273ab3",
-      "full": "7273ab39ed84f868e67f141aad5c977a94bb5f6f",
-      "msg": "Fix a typo in AGENTS.md",
-      "date": "2026-12-30T18:25:19Z"
-    },
-    {
-      "repo": "doitsujin/dxvk",
-      "name": "DXVK",
-      "old": "a7345f7",
-      "new": "e4fd172",
-      "full": "e4fd172b13c2c78a533c186617ec9895e20eae51",
-      "msg": "[meta] Update dxbc-spirv",
-      "date": "2026-12-30T17:04:49Z"
+      "old": "7273ab3",
+      "new": "585183f",
+      "full": "585183f5d39a8d19a62ca65f8f7ac8d5acda6703",
+      "msg": "Bumped to v0.4.6",
+      "date": "2026-12-30T19:44:14Z"
     },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "11acc2d",
-      "new": "466b755",
-      "full": "466b755bf3dfa5470c7de5b6abd4579567d7ff31",
-      "msg": "freedreno: Reject texture allocations >4GB",
-      "date": "2026-12-30T14:34:40.000+00:00"
+      "old": "466b755",
+      "new": "58359c2",
+      "full": "58359c2840f33668cfa6b007a87f7e31a9552930",
+      "msg": "ir3: Use cat.u32 with half sources for NIR's pack_*_2x16_split.",
+      "date": "2026-12-30T23:19:53.000+00:00"
     }
   ]
 }
