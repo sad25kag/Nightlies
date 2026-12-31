@@ -1,14 +1,14 @@
 {
-  "triggered_at": "2026-12-31T07:45:38Z",
+  "triggered_at": "2026-12-31T16:03:58Z",
   "changed": [
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "58359c2",
-      "new": "995ba81",
-      "full": "995ba814553dbc124d9f841f550d9ce210f865f5",
-      "msg": "radv: only enable threaded submit when a queue needs it",
-      "date": "2026-12-30T22:37:57.000-05:00"
+      "old": "995ba81",
+      "new": "44945d7",
+      "full": "44945d704522ab12da29e6ab039c437337e2ee10",
+      "msg": "aco: allow MI100",
+      "date": "2026-12-31T09:41:13.000+00:00"
     }
   ]
 }
