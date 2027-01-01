@@ -1,23 +1,14 @@
 {
-  "triggered_at": "2027-01-01T03:35:40Z",
+  "triggered_at": "2027-01-01T12:17:56Z",
   "changed": [
     {
       "repo": "FEX-Emu/FEX",
       "name": "FEX",
-      "old": "77f8921",
-      "new": "fe86f9d",
-      "full": "fe86f9d984a007d4db65143d12dbb8bae2fab491",
-      "msg": "Merge pull request #6282 from javelina-pkwy/fix/coreclr-w-xor-x",
-      "date": "2027-01-01T03:19:10Z"
-    },
-    {
-      "repo": "mesa/mesa",
-      "name": "Mesa (Turnip)",
-      "old": "40b9935",
-      "new": "c6a080d",
-      "full": "c6a080ddd9ec2ab096cc7ead97fe4dca7eb892e6",
-      "msg": "jay: Fix jay_is_null() for collect defs",
-      "date": "2026-12-31T21:42:13.000+00:00"
+      "old": "fe86f9d",
+      "new": "b90febf",
+      "full": "b90febffe3883c170825fb3cfe1ae71c72d99b55",
+      "msg": "Merge pull request #6279 from mstorsjo/remove-align-loops",
+      "date": "2027-01-01T10:26:38Z"
     }
   ]
 }
