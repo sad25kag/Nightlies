@@ -1,23 +1,32 @@
 {
-  "triggered_at": "2027-01-02T01:50:49Z",
+  "triggered_at": "2027-01-02T08:52:45Z",
   "changed": [
     {
-      "repo": "doitsujin/dxvk",
-      "name": "DXVK",
-      "old": "e4fd172",
-      "new": "d416e9c",
-      "full": "d416e9cab32d2a3d39c5431441b786786bece6d0",
-      "msg": "[meta] Update dxbc-spirv",
-      "date": "2027-01-02T00:29:57Z"
+      "repo": "ptitSeb/box64",
+      "name": "Box64 (Official)",
+      "old": "585183f",
+      "new": "ea56702",
+      "full": "ea567026c565cc2b283bb7a41c56493ca8736a86",
+      "msg": "[CMAKE] Make SAVE_MEM default",
+      "date": "2027-01-02T08:46:47Z"
+    },
+    {
+      "repo": "FEX-Emu/FEX",
+      "name": "FEX",
+      "old": "b90febf",
+      "new": "fdc513a",
+      "full": "fdc513a577cd05b76c69615f776a8aacb7675cc1",
+      "msg": "Merge pull request #6283 from pthariensflame/experimental-raoint-bmi3",
+      "date": "2027-01-02T06:00:02Z"
     },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "156afc3",
-      "new": "ddc46a8",
-      "full": "ddc46a8b423fd2f2ebbbf5d09cabe2009db317e1",
-      "msg": "gallium: fix integer overflow in util_resource_copy_region",
-      "date": "2027-01-01T23:09:16.000+00:00"
+      "old": "ddc46a8",
+      "new": "0a72b89",
+      "full": "0a72b89a4fdcd5b4f70ecc698ba5651e66745d6a",
+      "msg": "util/u_cpu_detect: store L3_affinity_masks in static .bss storage",
+      "date": "2027-01-02T04:12:35.000+00:00"
     }
   ]
 }
