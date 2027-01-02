@@ -1,32 +1,23 @@
 {
-  "triggered_at": "2027-01-02T08:52:45Z",
+  "triggered_at": "2027-01-02T16:00:22Z",
   "changed": [
     {
       "repo": "ptitSeb/box64",
       "name": "Box64 (Official)",
-      "old": "585183f",
-      "new": "ea56702",
-      "full": "ea567026c565cc2b283bb7a41c56493ca8736a86",
-      "msg": "[CMAKE] Make SAVE_MEM default",
-      "date": "2027-01-02T08:46:47Z"
-    },
-    {
-      "repo": "FEX-Emu/FEX",
-      "name": "FEX",
-      "old": "b90febf",
-      "new": "fdc513a",
-      "full": "fdc513a577cd05b76c69615f776a8aacb7675cc1",
-      "msg": "Merge pull request #6283 from pthariensflame/experimental-raoint-bmi3",
-      "date": "2027-01-02T06:00:02Z"
+      "old": "ea56702",
+      "new": "76a0ae5",
+      "full": "76a0ae5ae1bd46ec5a0f9401d880fbb736aa807f",
+      "msg": "[CMAKE] Only enable SAVE_MEM by default for ARM64 build",
+      "date": "2027-01-02T11:14:48Z"
     },
     {
       "repo": "mesa/mesa",
       "name": "Mesa (Turnip)",
-      "old": "ddc46a8",
-      "new": "0a72b89",
-      "full": "0a72b89a4fdcd5b4f70ecc698ba5651e66745d6a",
-      "msg": "util/u_cpu_detect: store L3_affinity_masks in static .bss storage",
-      "date": "2027-01-02T04:12:35.000+00:00"
+      "old": "0a72b89",
+      "new": "1212da9",
+      "full": "1212da991b506c27402983b3b198fd33d1a15d02",
+      "msg": "radeonsi/gfx12: emit only PA_SC_HIZ_INFO when HiZ is toggled",
+      "date": "2027-01-02T15:17:51.000+00:00"
     }
   ]
 }
